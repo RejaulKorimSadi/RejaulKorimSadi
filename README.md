@@ -7,7 +7,7 @@
 
 <br>
 
-I study why large language models state false things in the same confident tone they use for the truth. My B.Sc. thesis, *MRI of a Mad Machine: The Structural Origins of Hallucination*, traces those errors to three design choices inside the transformer and tests each one with pre-registered experiments, independent raters and open data. Alongside it, I am asking whether living neurons could one day hold part of a language model's context.
+I study why large language models state false things in the same confident tone they use for the truth. My B.Sc. thesis, [*Attention Mechanisms as Structural Drivers of Hallucination in Large Language Models*](https://github.com/RejaulKorimSadi/Attention-Drivers-of-Hallucination), traces those errors to three design choices inside the transformer and tests each one with pre-registered experiments, independent raters and open data. Alongside it, I am asking whether living neurons could one day hold part of a language model's context.
 
 <br>
 
